@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "dev:demo": "vite --open /demo.html",
-    "build": "tsc && vite build",
+    "build": "bun check && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
